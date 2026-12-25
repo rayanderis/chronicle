@@ -1,0 +1,67 @@
+{{define "page-case"}}
+<p class="page-meta">Status: {{.Case.Status}} · Opened {{.Case.OpenedAt}} · Updated {{.Case.UpdatedAt}}{{if .Case.ClosedAt}} · Closed {{.Case.ClosedAt}}{{end}} · <a href="/">&larr; all cases</a></p>
+{{if not .ReadOnly}}
+<form id="new-note" aria-label="Add note" data-case="{{.Case.ID}}">
+<label for="note-author">Author <input id="note-author" name="author" maxlength="100"></label>
+<label for="note-body">Body <textarea id="note-body" name="body" required rows="2" maxlength="20000"></textarea></label>
+<button type="submit">Add note</button>
+</form>
+<p id="msg" role="status" aria-live="polite"></p>
+{{end}}
+<h2>Notes ({{len .Notes}})</h2>
+<table>
+<caption class="sr-only">Notes on this case</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Author</th><th scope="col">Body</th><th scope="col">Created</th><th scope="col">Actions</th></tr></thead>
+<tbody>
+{{range .Notes}}<tr data-note="{{.ID}}">
+<td>{{.ID}}</td>
+<td>{{.Author}}</td>
+<td>{{.Body}}</td>
+<td>{{.CreatedAt}}{{if .EditedAt}} (edited {{.EditedAt}}){{end}}</td>
+<td>{{if not $.ReadOnly}}<button type="button" data-del-note="{{.ID}}" data-case="{{$.Case.ID}}" aria-label="Delete note {{.ID}}">delete</button>{{else}}—{{end}}</td>
+</tr>
+{{else}}<tr><td colspan="5">No notes.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{if .History}}
+<h2>Note history (append-only)</h2>
+<table>
+<caption class="sr-only">Append-only note history</caption>
+<thead><tr><th scope="col">Note</th><th scope="col">Change</th><th scope="col">Body</th><th scope="col">At</th></tr></thead>
+<tbody>
+{{range .History}}<tr><td>{{.NoteID}}</td><td>{{.Change}}</td><td>{{.Body}}</td><td>{{.ChangedAt}}</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}
+<h2>Correlations ({{len .Correlations}})</h2>
+{{if not .ReadOnly}}
+<form id="recompute-corr" aria-label="Recompute correlations" data-case="{{.Case.ID}}">
+<button type="submit">Recompute correlations</button>
+</form>
+{{end}}
+<table>
+<caption class="sr-only">Computed correlations with evidence sources and benign alternatives</caption>
+<thead><tr><th scope="col">Metric</th><th scope="col">Subject A</th><th scope="col">Subject B</th><th scope="col">Value</th><th scope="col">Confidence</th><th scope="col">Confidence basis</th><th scope="col">Evidence sources</th><th scope="col">Benign alternatives</th></tr></thead>
+<tbody>
+{{range .Correlations}}<tr>
+<td>{{.Metric}}</td><td>{{.SubjectA}}</td><td>{{.SubjectB}}</td><td>{{printf "%.4g" .Value}}</td><td>{{.Confidence}}</td><td>{{.ConfidenceBasis}}</td>
+<td>{{range .Sources}}<code>{{.EventID}}</code>{{if .Actor}} ({{.Actor}}){{end}}<br>{{end}}</td>
+<td>{{range .Alternatives}}<div>{{.}}</div>{{end}}</td>
+</tr>
+{{else}}<tr><td colspan="8">No correlations.{{if not $.ReadOnly}} Press "Recompute correlations" to derive them.{{end}}</td></tr>
+{{end}}
+</tbody>
+</table>
+<h2>Findings ({{len .Findings}})</h2>
+<table>
+<caption class="sr-only">Findings on this case</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Detail</th><th scope="col">Confidence</th><th scope="col">Created</th></tr></thead>
+<tbody>
+{{range .Findings}}<tr><td>{{.ID}}</td><td>{{.Title}}</td><td>{{.Detail}}</td><td>{{.Confidence}}</td><td>{{.CreatedAt}}</td></tr>
+{{else}}<tr><td colspan="5">No findings.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

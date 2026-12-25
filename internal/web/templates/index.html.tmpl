@@ -1,0 +1,25 @@
+{{define "page-index"}}
+{{if not .ReadOnly}}
+<form id="new-case" aria-label="Create case">
+<label for="new-case-title">Title <input id="new-case-title" name="title" required maxlength="200"></label>
+<label for="new-case-summary">Summary <input id="new-case-summary" name="summary" maxlength="2000"></label>
+<button type="submit">Create case</button>
+</form>
+<p id="msg" role="status" aria-live="polite"></p>
+{{end}}
+<h2>Cases ({{len .Cases}})</h2>
+<table>
+<caption class="sr-only">All open cases</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Summary</th><th scope="col">Created</th></tr></thead>
+<tbody>
+{{range .Cases}}<tr>
+<td><a href="/cases/{{.ID}}">{{.ID}}</a></td>
+<td><a href="/cases/{{.ID}}">{{.Title}}</a></td>
+<td>{{.Summary}}</td>
+<td>{{.CreatedAt}}</td>
+</tr>
+{{else}}<tr><td colspan="4">No cases yet.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

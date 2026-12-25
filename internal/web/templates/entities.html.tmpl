@@ -1,0 +1,18 @@
+{{define "page-entities"}}
+<h2>Entities by type</h2>
+{{template "chart-bars" .ByType}}
+<h2>All entities ({{len .Rows}})</h2>
+<table>
+<caption class="sr-only">Entities across all cases</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Name</th><th scope="col">Case</th><th scope="col">First seen</th><th scope="col">Last seen</th></tr></thead>
+<tbody>
+{{range .Rows}}<tr>
+<td>{{.ID}}</td><td>{{.Type}}</td><td>{{.Name}}</td>
+<td>{{if .CaseID}}<a href="/cases/{{.CaseID}}">{{.CaseID}}</a>{{else}}—{{end}}</td>
+<td>{{.FirstSeen}}</td><td>{{.LastSeen}}</td>
+</tr>
+{{else}}<tr><td colspan="6">No entities yet.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

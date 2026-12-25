@@ -1,0 +1,21 @@
+{
+  "answers": {
+    "Q1": "47",
+    "Q2": "43",
+    "Q3": "3",
+    "Q4": "3",
+    "Q5": "A UTF-8 BOM at file start, and mixed CRLF/LF line endings (plus a truncated final line without trailing newline)."
+  },
+  "dataset": "10-malformed-boundary",
+  "facts": {
+    "duplicate_extra_rows": 3,
+    "encoding_notes": "UTF-8 BOM; mixed CRLF/LF line endings; final line truncated mid-field, no trailing newline",
+    "expected_columns": 6,
+    "malformed_rows": 3,
+    "total_lines": 47,
+    "valid_rows": 43
+  },
+  "format": "csv",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

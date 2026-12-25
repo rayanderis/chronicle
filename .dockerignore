@@ -1,0 +1,15 @@
+# Keep the build context minimal (C13). The Dockerfile COPYs only go.mod,
+# cmd/ and internal/; everything else is excluded from the context.
+.git
+.gitignore
+build/
+dist/
+docs/
+fixtures/
+scripts/
+importer.test
+*.db
+*.db-wal
+*.db-shm
+Dockerfile
+.dockerignore

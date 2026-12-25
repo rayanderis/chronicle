@@ -1,0 +1,40 @@
+{{define "page-doc"}}<!DOCTYPE html>
+<html{{if .Theme}} data-theme="{{.Theme}}"{{end}} lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Chronicle — {{.Title}}</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<p class="brand"><a href="/">Chronicle</a> <span class="ver">SQLite {{.SQLiteVer}}</span></p>
+{{template "site-nav" .}}
+</header>
+{{if .ReadOnly}}<p class="banner" role="status">Read-only mode — all writes are disabled.</p>{{end}}
+<main id="main" tabindex="-1">
+<h1>{{.H1}}</h1>
+{{.Body}}
+</main>
+<footer class="site-footer"><p>Offline evidence timeline — fictional synthetic data only.</p></footer>
+</body>
+</html>
+{{end}}
+
+{{define "site-nav"}}
+<nav aria-label="Primary">
+<ul>
+<li><a href="/"{{if eq .NavActive "cases"}} aria-current="page"{{end}}>Cases</a></li>
+<li><a href="/import"{{if eq .NavActive "import"}} aria-current="page"{{end}}>Import</a></li>
+<li><a href="/timeline"{{if eq .NavActive "timeline"}} aria-current="page"{{end}}>Timeline</a></li>
+<li><a href="/findings"{{if eq .NavActive "findings"}} aria-current="page"{{end}}>Findings</a></li>
+<li><a href="/entities"{{if eq .NavActive "entities"}} aria-current="page"{{end}}>Entities</a></li>
+<li><a href="/charts"{{if eq .NavActive "charts"}} aria-current="page"{{end}}>Charts</a></li>
+<li><a href="/notes"{{if eq .NavActive "notes"}} aria-current="page"{{end}}>Notes</a></li>
+<li><a href="/settings"{{if eq .NavActive "settings"}} aria-current="page"{{end}}>Settings</a></li>
+</ul>
+</nav>
+{{end}}

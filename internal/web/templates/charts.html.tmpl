@@ -1,0 +1,17 @@
+{{define "page-charts"}}
+{{range .Blocks}}
+<h2>{{.Title}}</h2>
+{{template "chart-bars" .Bars}}
+{{else}}<p>No chart data yet.</p>{{end}}
+{{end}}
+
+{{define "chart-bars"}}
+<ul class="chart">
+{{range .}}<li class="chart-row">
+<span class="chart-label">{{.Label}}</span>
+<meter min="0" max="100" value="{{printf "%.0f" .Pct}}" aria-label="{{.Label}}: {{.Count}} {{.Unit}}"></meter>
+<span class="chart-value">{{.Count}}</span>
+</li>
+{{else}}<li>No data.</li>{{end}}
+</ul>
+{{end}}

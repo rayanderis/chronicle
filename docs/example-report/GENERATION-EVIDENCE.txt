@@ -1,0 +1,6 @@
+C13 example report generation - 2026-12-25T03:52:12Z
+server: dist/chronicle on 127.0.0.1:38431, temporary database (synthetic C09 datasets only)
+d7551c41785b22b5e8c0b621f2485d18fec5728ba1c1486b1127fadb031c0317  example-report.html
+e18f32e4fa11ea61aa36b67a151bb42c4c426a738cce3e7adedb35197f10db39  example-report.json
+307c84fff6752ca2e41dc58083c431dd111ea2de4fe8cb4c70341c8caa065277  example-report.csv
+7fedc5b6d15c415cc07a1d2ee921be221a78d118b2604e686ee74cb84caa0683  example-report.pdf

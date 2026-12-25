@@ -1,0 +1,20 @@
+# build artifacts (C02)
+build/
+dist/
+# runtime data
+*.db
+*.db-wal
+*.db-shm
+# go test binaries (C16)
+*.test
+
+/evidence/
+/docs/evidence/
+*.sqlite*
+*.db-journal
+.env*
+*.pem
+*.key
+*.log
+__pycache__/
+!/fixtures/datasets/*/*.log

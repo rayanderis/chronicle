@@ -1,0 +1,185 @@
+/* Chronicle C07 — accessible light/dark theme. No build step: tokens are CSS
+ * custom properties; the html[data-theme] attribute (set server-side from the
+ * persisted settings KV store) overrides the OS prefers-color-scheme default.
+ * Every text/background pair below is asserted >= 4.5:1 (WCAG 2.1 AA) by
+ * internal/web/c07_a11y_test.go; borders >= 3:1 against the page background and surface. */
+
+:root {
+  color-scheme: light;
+  --text: #1a1f24;
+  --bg: #ffffff;
+  --muted: #454f59;
+  --accent: #0f5bb5;
+  --accent-ink: #ffffff;
+  --border: #6a737c;
+  --surface: #eef1f4;
+  --danger: #a4262c;
+  --danger-ink: #ffffff;
+  --focus: #0f5bb5;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --text: #e6eaee;
+  --bg: #10151a;
+  --muted: #a3aeb8;
+  --accent: #82b6ec;
+  --accent-ink: #0b1220;
+  --border: #6e7883;
+  --surface: #1c242c;
+  --danger: #ffb1a9;
+  --danger-ink: #40060a;
+  --focus: #82b6ec;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --text: #e6eaee;
+    --bg: #10151a;
+    --muted: #a3aeb8;
+    --accent: #82b6ec;
+    --accent-ink: #0b1220;
+    --border: #6e7883;
+    --surface: #1c242c;
+    --danger: #ffb1a9;
+    --danger-ink: #40060a;
+    --focus: #82b6ec;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+main { max-width: 68rem; margin: 0 auto; padding: 1rem; }
+main:focus { outline: 2px solid var(--focus); outline-offset: -2px; }
+
+a { color: var(--accent); }
+a:visited { color: var(--accent); } /* keep visited links at full contrast */
+
+/* Skip link: visually hidden until focused (WCAG 2.4.1 bypass blocks). */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.skip-link:focus { left: 0; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.site-header { border-bottom: 1px solid var(--border); padding: 0.5rem 1rem 0; }
+.brand { font-weight: 700; margin: 0 0 0.5rem; }
+.brand a { color: var(--text); text-decoration: none; }
+.ver { color: var(--muted); font-weight: 400; font-size: 0.85rem; }
+
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0; padding: 0; }
+nav a {
+  display: inline-block;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  text-decoration: none;
+}
+nav a[aria-current="page"] {
+  border-color: var(--border);
+  background: var(--surface);
+  font-weight: 700;
+}
+
+.banner {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background: var(--danger);
+  color: var(--danger-ink);
+  font-weight: 700;
+}
+
+.notice {
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 0.25rem;
+}
+
+.error {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--danger);
+  border-radius: 0.25rem;
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.msg-error { color: var(--danger); }
+
+.page-meta { color: var(--muted); }
+
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+caption { caption-side: top; text-align: left; color: var(--muted); padding: 0.25rem 0; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+th, td { border: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+th { background: var(--surface); }
+tbody tr:nth-child(even) { background: var(--surface); }
+
+form { margin: 1rem 0; display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: flex-end; }
+label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.9rem; }
+fieldset { border: 1px solid var(--border); border-radius: 0.25rem; display: flex; gap: 1rem; flex-wrap: wrap; padding: 0.5rem 0.75rem; }
+fieldset legend { padding: 0 0.25rem; }
+fieldset label { flex-direction: row; align-items: center; }
+
+input, textarea, button, select, meter { font: inherit; }
+input, textarea, select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  background: var(--bg);
+  color: var(--text);
+}
+button {
+  padding: 0.45rem 0.9rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent);
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+input:disabled, button:disabled, textarea:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.hint { color: var(--muted); font-size: 0.9rem; }
+code {
+  font-family: ui-monospace, "Cascadia Mono", monospace;
+  font-size: 0.85em;
+  background: var(--surface);
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+}
+
+/* Charts: semantic <meter> bars — accessible without JS or inline styles. */
+.chart { list-style: none; margin: 0.5rem 0 1.5rem; padding: 0; display: grid; gap: 0.35rem; }
+.chart-row { display: grid; grid-template-columns: 12rem 1fr 5rem; gap: 0.5rem; align-items: center; }
+.chart-label { font-weight: 600; }
+.chart-value { text-align: right; font-variant-numeric: tabular-nums; }
+meter { width: 100%; height: 1.1rem; accent-color: var(--accent); }
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 2rem; padding: 1rem; color: var(--muted); font-size: 0.85rem; }

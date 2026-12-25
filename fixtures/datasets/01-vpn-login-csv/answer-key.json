@@ -1,0 +1,22 @@
+{
+  "answers": {
+    "Q1": "120",
+    "Q2": "18",
+    "Q3": "12",
+    "Q4": "2026-12-14T00:13:00Z",
+    "Q5": "Godfrey Lindqvist"
+  },
+  "dataset": "01-vpn-login-csv",
+  "facts": {
+    "failure_count": 18,
+    "first_ts": "2026-12-14T00:13:00Z",
+    "last_ts": "2026-12-14T21:54:00Z",
+    "row_count": 120,
+    "top_fail_user": "Godfrey Lindqvist",
+    "top_fail_user_count": 3,
+    "unique_users": 12
+  },
+  "format": "csv",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

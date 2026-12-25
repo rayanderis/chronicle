@@ -1,0 +1,16 @@
+{{define "page-notes"}}
+<h2>All notes ({{len .Rows}})</h2>
+<table>
+<caption class="sr-only">Notes across all cases</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Case</th><th scope="col">Author</th><th scope="col">Body</th><th scope="col">Created</th><th scope="col">Edited</th><th scope="col">Deleted</th></tr></thead>
+<tbody>
+{{range .Rows}}<tr>
+<td>{{.ID}}</td>
+<td>{{if .CaseID}}<a href="/cases/{{.CaseID}}">{{.CaseID}}{{with index $.CaseTitles .CaseID}} — {{.}}{{end}}</a>{{else}}—{{end}}</td>
+<td>{{.Author}}</td><td>{{.Body}}</td><td>{{.CreatedAt}}</td><td>{{if .EditedAt}}{{.EditedAt}}{{else}}—{{end}}</td><td>{{if .DeletedAt}}{{.DeletedAt}}{{else}}—{{end}}</td>
+</tr>
+{{else}}<tr><td colspan="7">No notes yet.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

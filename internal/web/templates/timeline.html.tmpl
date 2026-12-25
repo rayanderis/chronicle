@@ -1,0 +1,28 @@
+{{define "page-timeline"}}
+<form method="get" action="/timeline" aria-label="Filter timeline">
+<label for="f-q">Full-text search <input id="f-q" type="search" name="q" value="{{.Q}}"></label>
+<label for="f-kind">Kind <input id="f-kind" name="kind" value="{{.Kind}}"></label>
+<label for="f-actor">Actor <input id="f-actor" name="actor" value="{{.Actor}}"></label>
+<label for="f-outcome">Outcome <input id="f-outcome" name="outcome" value="{{.Outcome}}"></label>
+<label for="f-from">From (date) <input id="f-from" type="date" name="from" value="{{.From}}"></label>
+<label for="f-to">To (date) <input id="f-to" type="date" name="to" value="{{.To}}"></label>
+<label for="f-limit">Limit <input id="f-limit" type="number" name="limit" min="1" max="10000" value="{{.Limit}}"></label>
+<button type="submit">Filter</button>
+</form>
+<p class="hint">Showing {{len .Rows}} row(s); search is backed by the FTS5 index; timestamps are UTC.</p>
+<table>
+<caption class="sr-only">Timeline events matching the current filter</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Occurred</th><th scope="col">Precision</th><th scope="col">Kind</th><th scope="col">Actor</th><th scope="col">Action</th><th scope="col">Outcome</th><th scope="col">Raw text</th><th scope="col">Case</th></tr></thead>
+<tbody>
+{{range .Rows}}<tr>
+<td>{{.ID}}</td>
+<td>{{if .TimeStart}}{{.TimeStart}} → {{if .TimeEnd}}{{.TimeEnd}}{{else}}?{{end}}{{else}}{{.OccurredAt}}{{end}}</td>
+<td>{{.Precision}}</td><td>{{.Kind}}</td><td>{{.Actor}}</td><td>{{.Action}}</td><td>{{.Outcome}}</td><td>{{.RawText}}</td>
+<td>{{if .CaseID}}<a href="/cases/{{.CaseID}}">{{.CaseID}}</a>{{else}}—{{end}}</td>
+</tr>
+{{else}}<tr><td colspan="9">No events match the filter.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{if .NextCursor}}<p><a href="/timeline?{{range $i, $p := .QueryParams}}{{if $i}}&{{end}}{{$p.Name}}={{$p.Value}}{{end}}" rel="next">Next page →</a></p>{{end}}
+{{end}}

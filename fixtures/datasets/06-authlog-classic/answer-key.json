@@ -1,0 +1,28 @@
+{
+  "answers": {
+    "Q1": "80",
+    "Q2": "38",
+    "Q3": "Beatrix Osei, Bertram Quill, Casimir Bell, Mariposa Cruz, Ravi Anand, Theodora Vance",
+    "Q4": "vpn-01",
+    "Q5": "2026 \u2014 the fixture is dated Dec 2026 and the plan fixes fixture timestamps to the project year; the importer must inject the year and normalise to UTC RFC3339."
+  },
+  "dataset": "06-authlog-classic",
+  "facts": {
+    "accepted_password_count": 25,
+    "failed_password_count": 38,
+    "line_count": 80,
+    "top_host": "vpn-01",
+    "top_host_count": 21,
+    "unique_invalid_users": [
+      "Beatrix Osei",
+      "Bertram Quill",
+      "Casimir Bell",
+      "Mariposa Cruz",
+      "Ravi Anand",
+      "Theodora Vance"
+    ]
+  },
+  "format": "auth",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

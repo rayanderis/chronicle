@@ -1,0 +1,729 @@
+{
+ "metadata": {
+  "generator": "chronicle-c09-synthetic",
+  "company": "Meridian & Vale Consulting",
+  "case_ref": "CASE-2026-014"
+ },
+ "events": [
+  {
+   "ts": "2026-12-14T00:12:00Z",
+   "host": "db-01",
+   "user": "Emile Fontaine",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:19:00Z",
+   "host": "web-01",
+   "user": "Emile Fontaine",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:20:00Z",
+   "host": "vpn-01",
+   "user": "Ravi Anand",
+   "severity": 4,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:22:00Z",
+   "host": "vpn-01",
+   "user": "Bertram Quill",
+   "severity": 2,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:23:00Z",
+   "host": "vpn-01",
+   "user": "Bertram Quill",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:25:00Z",
+   "host": "fw-01",
+   "user": "Ravi Anand",
+   "severity": 5,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:40:00Z",
+   "host": "vpn-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:49:00Z",
+   "host": "mail-01",
+   "user": "Casimir Bell",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T00:56:00Z",
+   "host": "web-01",
+   "user": "Solveig Marchetti",
+   "severity": 5,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:11:00Z",
+   "host": "ws-01",
+   "user": "Solveig Marchetti",
+   "severity": 2,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:13:00Z",
+   "host": "vpn-01",
+   "user": "Mariposa Cruz",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:25:00Z",
+   "host": "mail-01",
+   "user": "Nadia Okafor",
+   "severity": 4,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:29:00Z",
+   "host": "web-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:40:00Z",
+   "host": "web-01",
+   "user": "Nadia Okafor",
+   "severity": 3,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:53:00Z",
+   "host": "ws-01",
+   "user": "Mariposa Cruz",
+   "severity": 4,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:56:00Z",
+   "host": "vpn-01",
+   "user": "Emile Fontaine",
+   "severity": 1,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T01:58:00Z",
+   "host": "ws-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:12:00Z",
+   "host": "web-01",
+   "user": "Solveig Marchetti",
+   "severity": 5,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:19:00Z",
+   "host": "web-01",
+   "user": "Solveig Marchetti",
+   "severity": 4,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:30:00Z",
+   "host": "db-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:34:00Z",
+   "host": "vpn-01",
+   "user": "Beatrix Osei",
+   "severity": 2,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:42:00Z",
+   "host": "web-01",
+   "user": "Beatrix Osei",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:43:00Z",
+   "host": "vpn-01",
+   "user": "Casimir Bell",
+   "severity": 5,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T02:44:00Z",
+   "host": "web-01",
+   "user": "Beatrix Osei",
+   "severity": 3,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:00:00Z",
+   "host": "fw-01",
+   "user": "Nadia Okafor",
+   "severity": 4,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:01:00Z",
+   "host": "vpn-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:02:00Z",
+   "host": "mail-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 3,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:07:00Z",
+   "host": "db-01",
+   "user": "Ravi Anand",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:09:00Z",
+   "host": "mail-01",
+   "user": "Casimir Bell",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:20:00Z",
+   "host": "db-01",
+   "user": "Bertram Quill",
+   "severity": 3,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:27:00Z",
+   "host": "vpn-01",
+   "user": "Solveig Marchetti",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:29:00Z",
+   "host": "fw-01",
+   "user": "Wendell Achebe",
+   "severity": 5,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:44:00Z",
+   "host": "web-01",
+   "user": "Wendell Achebe",
+   "severity": 2,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:49:00Z",
+   "host": "db-01",
+   "user": "Nadia Okafor",
+   "severity": 3,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T03:55:00Z",
+   "host": "web-01",
+   "user": "Ravi Anand",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T04:05:00Z",
+   "host": "fw-01",
+   "user": "Wendell Achebe",
+   "severity": 4,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T04:18:00Z",
+   "host": "fw-01",
+   "user": "Mariposa Cruz",
+   "severity": 2,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T04:24:00Z",
+   "host": "ws-01",
+   "user": "Casimir Bell",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T04:35:00Z",
+   "host": "db-01",
+   "user": "Nadia Okafor",
+   "severity": 5,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T04:49:00Z",
+   "host": "vpn-01",
+   "user": "Emile Fontaine",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:03:00Z",
+   "host": "web-01",
+   "user": "Bertram Quill",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:18:00Z",
+   "host": "mail-01",
+   "user": "Nadia Okafor",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:27:00Z",
+   "host": "vpn-01",
+   "user": "Solveig Marchetti",
+   "severity": 5,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:36:00Z",
+   "host": "mail-01",
+   "user": "Emile Fontaine",
+   "severity": 4,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:38:00Z",
+   "host": "fw-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 4,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T05:49:00Z",
+   "host": "fw-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 1,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:03:00Z",
+   "host": "ws-01",
+   "user": "Emile Fontaine",
+   "severity": 4,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:18:00Z",
+   "host": "fw-01",
+   "user": "Theodora Vance",
+   "severity": 4,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:26:00Z",
+   "host": "web-01",
+   "user": "Solveig Marchetti",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:35:00Z",
+   "host": "mail-01",
+   "user": "Emile Fontaine",
+   "severity": 4,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:44:00Z",
+   "host": "web-01",
+   "user": "Theodora Vance",
+   "severity": 1,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T06:53:00Z",
+   "host": "mail-01",
+   "user": "Ravi Anand",
+   "severity": 5,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T07:03:00Z",
+   "host": "ws-01",
+   "user": "Imogen Hartwell",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T07:11:00Z",
+   "host": "ws-01",
+   "user": "Casimir Bell",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T07:23:00Z",
+   "host": "ws-01",
+   "user": "Mariposa Cruz",
+   "severity": 1,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T07:36:00Z",
+   "host": "web-01",
+   "user": "Ravi Anand",
+   "severity": 4,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T07:49:00Z",
+   "host": "ws-01",
+   "user": "Wendell Achebe",
+   "severity": 3,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:02:00Z",
+   "host": "vpn-01",
+   "user": "Wendell Achebe",
+   "severity": 5,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:13:00Z",
+   "host": "vpn-01",
+   "user": "Nadia Okafor",
+   "severity": 5,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:21:00Z",
+   "host": "db-01",
+   "user": "Emile Fontaine",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:23:00Z",
+   "host": "mail-01",
+   "user": "Theodora Vance",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:35:00Z",
+   "host": "fw-01",
+   "user": "Nadia Okafor",
+   "severity": 1,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:49:00Z",
+   "host": "mail-01",
+   "user": "Beatrix Osei",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T08:56:00Z",
+   "host": "web-01",
+   "user": "Bertram Quill",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:01:00Z",
+   "host": "ws-01",
+   "user": "Wendell Achebe",
+   "severity": 3,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:07:00Z",
+   "host": "web-01",
+   "user": "Casimir Bell",
+   "severity": 4,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:14:00Z",
+   "host": "vpn-01",
+   "user": "Bertram Quill",
+   "severity": 1,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:26:00Z",
+   "host": "ws-01",
+   "user": "Imogen Hartwell",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:32:00Z",
+   "host": "ws-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:41:00Z",
+   "host": "fw-01",
+   "user": "Wendell Achebe",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:56:00Z",
+   "host": "ws-01",
+   "user": "Solveig Marchetti",
+   "severity": 4,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T09:57:00Z",
+   "host": "web-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:06:00Z",
+   "host": "fw-01",
+   "user": "Imogen Hartwell",
+   "severity": 4,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:10:00Z",
+   "host": "vpn-01",
+   "user": "Beatrix Osei",
+   "severity": 2,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:23:00Z",
+   "host": "web-01",
+   "user": "Emile Fontaine",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:33:00Z",
+   "host": "vpn-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:47:00Z",
+   "host": "web-01",
+   "user": "Theodora Vance",
+   "severity": 3,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:48:00Z",
+   "host": "web-01",
+   "user": "Solveig Marchetti",
+   "severity": 2,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T10:53:00Z",
+   "host": "ws-01",
+   "user": "Emile Fontaine",
+   "severity": 3,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:08:00Z",
+   "host": "db-01",
+   "user": "Theodora Vance",
+   "severity": 4,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:15:00Z",
+   "host": "db-01",
+   "user": "Emile Fontaine",
+   "severity": 4,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:18:00Z",
+   "host": "vpn-01",
+   "user": "Casimir Bell",
+   "severity": 4,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:21:00Z",
+   "host": "mail-01",
+   "user": "Bertram Quill",
+   "severity": 3,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:35:00Z",
+   "host": "db-01",
+   "user": "Godfrey Lindqvist",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:40:00Z",
+   "host": "fw-01",
+   "user": "Beatrix Osei",
+   "severity": 2,
+   "category": "registry",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T11:52:00Z",
+   "host": "ws-01",
+   "user": "Theodora Vance",
+   "severity": 2,
+   "category": "network",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T12:01:00Z",
+   "host": "ws-01",
+   "user": "Ravi Anand",
+   "severity": 1,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T12:05:00Z",
+   "host": "vpn-01",
+   "user": "Wendell Achebe",
+   "severity": 3,
+   "category": "dns",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T12:18:00Z",
+   "host": "vpn-01",
+   "user": "Nadia Okafor",
+   "severity": 3,
+   "category": "process",
+   "message": "synthetic endpoint observation"
+  },
+  {
+   "ts": "2026-12-14T12:28:00Z",
+   "host": "mail-01",
+   "user": "Ravi Anand",
+   "severity": 2,
+   "category": "file",
+   "message": "synthetic endpoint observation"
+  }
+ ]
+}

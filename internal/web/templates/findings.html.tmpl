@@ -1,0 +1,18 @@
+{{define "page-findings"}}
+<h2>Findings by confidence</h2>
+{{template "chart-bars" .ByConfidence}}
+<h2>All findings ({{len .Rows}})</h2>
+<table>
+<caption class="sr-only">Findings across all cases</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Case</th><th scope="col">Title</th><th scope="col">Detail</th><th scope="col">Confidence</th><th scope="col">Created</th></tr></thead>
+<tbody>
+{{range .Rows}}<tr>
+<td>{{.ID}}</td>
+<td>{{if .CaseID}}<a href="/cases/{{.CaseID}}">{{.CaseID}}{{with index $.CaseTitles .CaseID}} — {{.}}{{end}}</a>{{else}}—{{end}}</td>
+<td>{{.Title}}</td><td>{{.Detail}}</td><td>{{.Confidence}}</td><td>{{.CreatedAt}}</td>
+</tr>
+{{else}}<tr><td colspan="6">No findings yet.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

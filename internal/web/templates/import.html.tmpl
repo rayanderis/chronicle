@@ -1,0 +1,24 @@
+{{define "page-import"}}
+{{if .Notice}}<p class="notice" role="status">{{.Notice}}</p>{{end}}
+{{if .Failure}}<p class="error" role="alert" id="import-error">{{.Failure}}</p>{{end}}
+{{if not .ReadOnly}}
+<form method="post" action="/import" aria-label="Import evidence file">
+<label for="import-path">Source file path (server-local, e.g. fixtures/datasets/01/…) <input id="import-path" name="path" value="{{.Path}}"{{if .Failure}} aria-describedby="import-error" aria-invalid="true"{{end}} required></label>
+<label for="import-case">Case ID (0 = none) <input id="import-case" name="case_id" type="number" min="0" value="0"></label>
+<button type="submit">Import</button>
+</form>
+<p class="hint">With JavaScript enabled, <code>POST /api/imports</code> ({path, case_id}) does the same import and returns JSON.</p>
+{{end}}
+<h2>Import batches ({{len .Batches}})</h2>
+<table>
+<caption class="sr-only">Import batch history</caption>
+<thead><tr><th scope="col">ID</th><th scope="col">Format</th><th scope="col">Status</th><th scope="col">Source</th><th scope="col">SHA-256</th><th scope="col">Bytes</th><th scope="col">Started</th><th scope="col">Finished</th><th scope="col">Case</th><th scope="col">Stats</th></tr></thead>
+<tbody>
+{{range .Batches}}<tr>
+<td>{{.ID}}</td><td>{{.Format}}</td><td>{{.Status}}</td><td><code>{{.SourcePath}}</code></td><td><code>{{.SourceSHA256}}</code></td><td>{{.Bytes}}</td><td>{{.StartedAt}}</td><td>{{if .FinishedAt}}{{.FinishedAt}}{{else}}—{{end}}</td><td>{{if .CaseID}}<a href="/cases/{{.CaseID}}">{{.CaseID}}</a>{{else}}—{{end}}</td><td><code>{{.StatsJSON}}</code></td>
+</tr>
+{{else}}<tr><td colspan="10">No imports yet.</td></tr>
+{{end}}
+</tbody>
+</table>
+{{end}}

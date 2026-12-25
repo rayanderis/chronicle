@@ -1,0 +1,24 @@
+{
+  "answers": {
+    "Q1": "80",
+    "Q2": "31",
+    "Q3": "76",
+    "Q4": "tcp",
+    "Q5": "CASE-2026-015"
+  },
+  "dataset": "04-siem-export-xml",
+  "facts": {
+    "event_count": 80,
+    "first_ts": "2026-12-14T00:04:00Z",
+    "outcome_counts": {
+      "alert": 13,
+      "allow": 36,
+      "deny": 31
+    },
+    "top_protocol": "tcp",
+    "unique_src_ips": 76
+  },
+  "format": "xml",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

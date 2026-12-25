@@ -1,0 +1,24 @@
+{{define "page-settings"}}
+{{if .Saved}}<p class="notice" role="status">Settings saved.</p>{{end}}
+{{if .Failure}}<p class="error" role="alert" id="settings-error">{{.Failure}}</p>{{end}}
+<form method="post" action="/settings" aria-label="Preferences">
+<fieldset>
+<legend>Theme</legend>
+<label><input type="radio" name="theme" value="light"{{if eq .Theme "light"}} checked{{end}}{{if .ReadOnly}} disabled{{end}}> Light</label>
+<label><input type="radio" name="theme" value="dark"{{if eq .Theme "dark"}} checked{{end}}{{if .ReadOnly}} disabled{{end}}> Dark</label>
+<label><input type="radio" name="theme" value="auto"{{if eq .Theme "auto"}} checked{{end}}{{if .ReadOnly}} disabled{{end}}> Auto (follow OS)</label>
+</fieldset>
+<fieldset>
+<legend>Export redaction</legend>
+<label><input type="checkbox" name="redact_strict" value="on"{{if .StrictVal}} checked{{end}}{{if .ReadOnly}} disabled{{end}}> Strict mode: mask fictional entity names outside the allow-list at export time (C08)</label>
+<label for="redact-allowlist">Allow-list (comma-separated fictional entity names kept verbatim in strict exports, max 256 names / 4096 bytes)
+<input id="redact-allowlist" type="text" name="redact_allowlist" value="{{.Allowlist}}" autocomplete="off"{{if .Failure}} aria-describedby="settings-error" aria-invalid="true"{{end}}{{if .ReadOnly}} disabled{{end}}>
+</label>
+</fieldset>
+<label for="page-size">Page size (rows per list page, 10–500)
+<input id="page-size" type="number" name="page_size" min="10" max="500" value="{{.PageSize}}"{{if .Failure}} aria-describedby="settings-error" aria-invalid="true"{{end}}{{if .ReadOnly}} disabled{{end}}>
+</label>
+{{if not .ReadOnly}}<button type="submit">Save</button>{{else}}<p class="hint">Read-only mode: preferences cannot be changed.</p>{{end}}
+</form>
+<p class="hint">Theme, page size, strict export redaction and the redaction allow-list are stored in the <code>settings</code> KV table; every write is audit-logged (key only, never value).</p>
+{{end}}

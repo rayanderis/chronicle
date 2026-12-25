@@ -1,0 +1,27 @@
+{
+  "answers": {
+    "Q1": "100",
+    "Q2": "30",
+    "Q3": "13",
+    "Q4": "12",
+    "Q5": "2026-12-14T00:01:00Z .. 2026-12-14T16:26:00Z"
+  },
+  "dataset": "02-auth-events-jsonl",
+  "facts": {
+    "by_event": {
+      "account_locked": 11,
+      "failed_password": 13,
+      "session_close": 17,
+      "session_open": 29,
+      "sudo": 30
+    },
+    "failed_password_count": 13,
+    "first_ts": "2026-12-14T00:01:00Z",
+    "last_ts": "2026-12-14T16:26:00Z",
+    "record_count": 100,
+    "unique_users": 12
+  },
+  "format": "jsonl",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

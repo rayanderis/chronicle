@@ -1,0 +1,32 @@
+{
+  "answers": {
+    "Q1": "90",
+    "Q2": "28",
+    "Q3": "6",
+    "Q4": "dns, file, network, process, registry",
+    "Q5": "CASE-2026-014"
+  },
+  "dataset": "03-endpoint-events-json",
+  "facts": {
+    "categories": [
+      "dns",
+      "file",
+      "network",
+      "process",
+      "registry"
+    ],
+    "event_count": 90,
+    "first_ts": "2026-12-14T00:12:00Z",
+    "severity_counts": {
+      "1": 7,
+      "2": 29,
+      "3": 26,
+      "4": 18,
+      "5": 10
+    },
+    "unique_hosts": 6
+  },
+  "format": "json",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

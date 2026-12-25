@@ -1,0 +1,26 @@
+{
+  "answers": {
+    "Q1": "85",
+    "Q2": "15",
+    "Q3": "82",
+    "Q4": "/portal/login",
+    "Q5": "ChronicleTrain/1.0 (synthetic)"
+  },
+  "dataset": "08-web-access-combined",
+  "facts": {
+    "count_404": 15,
+    "request_count": 85,
+    "status_counts": {
+      "200": 46,
+      "301": 10,
+      "404": 15,
+      "500": 14
+    },
+    "top_path": "/portal/login",
+    "top_path_count": 18,
+    "unique_ips": 82
+  },
+  "format": "web",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}

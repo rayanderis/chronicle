@@ -1,0 +1,26 @@
+{
+  "answers": {
+    "Q1": "75",
+    "Q2": "58",
+    "Q3": "48",
+    "Q4": "73",
+    "Q5": "3389"
+  },
+  "dataset": "07-firewall-kernel-log",
+  "facts": {
+    "allow_count": 17,
+    "block_count": 58,
+    "line_count": 75,
+    "proto_counts": {
+      "icmp": 6,
+      "tcp": 48,
+      "udp": 21
+    },
+    "top_dpt": "3389",
+    "top_dpt_count": 18,
+    "unique_src_ips": 73
+  },
+  "format": "firewall",
+  "generated_by": "scripts/gen_c09_fixtures.py",
+  "seed": 20261218
+}
